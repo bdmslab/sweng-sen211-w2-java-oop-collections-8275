@@ -1,0 +1,25 @@
+{
+  "name": "SWENG LAB: Java OOP, Collections, Polymorphism, Streams & File Handling",
+  "image": "mcr.microsoft.com/devcontainers/java:21-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "pomdtr.excalidraw-editor",
+        "eamodio.gitlens",
+        "usernamehw.errorlens",
+        "github.copilot",
+        "vscjava.vscode-java-pack",
+        "redhat.java"
+      ],
+      "settings": {
+        "excalidraw.autoSave": true,
+        "editor.formatOnSave": true,
+        "editor.tabSize": 2
+      }
+    }
+  },
+  "remoteUser": "vscode"
+}
