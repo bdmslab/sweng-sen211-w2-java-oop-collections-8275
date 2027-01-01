@@ -1,0 +1,4 @@
+STU001 - Aisha Musa (CGPA: 4.72)
+STU004 - Fatima Sani (CGPA: 4.72)
+STU003 - Tunde Ade (CGPA: 4.55)
+STU006 - Grace Eze (CGPA: 4.50)
